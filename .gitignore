@@ -1,0 +1,40 @@
+# Claude Code internal
+.agents/
+.claude/
+skills-lock.json
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Credentials & secrets
+.credentials.json
+*.pem
+*.key
+
+# Temp files
+~$*.docx
+~WRL*.tmp
+*.tmp
+
+# Raw data (too large, 42MB)
+RESSET 债券_交易所债券行情/
+
+# Generated outputs
+bond_prediction/output/
+bond_prediction/logs/
+bond_prediction/models/
+
+# Docx binary outputs (regeneratable)
+*.docx
+thesis_unpacked/
+
+# OS
+Thumbs.db
+.DS_Store
